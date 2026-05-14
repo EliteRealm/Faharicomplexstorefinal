@@ -72,21 +72,18 @@ $products = $result->fetch_all(MYSQLI_ASSOC);
             </div>
         </nav>
     </header>
-
     <main>
         <section id="welcome-section">
             <h1>Welcome to Fahari complex</h1>
             <h2>Discover Amazing Deals!</h2>
             <p>Find pre-loved treasures near you.</p>
         </section>
-
         <section id="search-holder">
             <form action="index.php" method="GET">
                 <input type="search" name="q" placeholder="Search for products..." value="<?php echo htmlspecialchars($search_query); ?>">
                 <input type="submit" value="Search">
             </form>
         </section>
-
         <section id="filters-section">
             <div>
                 <div id="filter-by-category">
@@ -106,7 +103,6 @@ $products = $result->fetch_all(MYSQLI_ASSOC);
                 </div>
             </div>
         </section>
-
         <section id="products-section">
             <?php if (empty($products)): ?>
                 <p style="text-align:center; padding: 40px; font-size: 1.2em;">No products found. Try a different search or category.</p>
@@ -126,7 +122,6 @@ $products = $result->fetch_all(MYSQLI_ASSOC);
             <?php endif; ?>
         </section>
     </main>
-
     <footer>
         <div id="footer-container">
             <div>
@@ -146,7 +141,6 @@ $products = $result->fetch_all(MYSQLI_ASSOC);
     </footer>
 </body>
 </html>
-
 <?php
 $stmt->close();
 $conn->close();
